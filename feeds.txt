@@ -1,0 +1,4 @@
+https://feeds.bbci.co.uk/news/world/rss.xml
+https://feeds.npr.org/1001/rss.xml
+https://www.theguardian.com/world/rss
+https://www.aljazeera.com/xml/rss/all.xml
